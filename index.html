@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نقشِ سخن | دفتر شناخت ادبیات</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Amiri:wght@400;700&display=swap');
+:root{
+ --paper:#f4ead7;--paper2:#fbf5e9;--ink:#463326;--muted:#806b56;
+ --brown:#79543b;--brown2:#a47a57;--line:#d7c3a7;--gold:#b58a4d;
+ --shadow:0 12px 35px rgba(67,45,27,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:'Vazirmatn',Tahoma,sans-serif;background:
+ radial-gradient(ellipse at 10% 10%,rgba(181,138,77,.10),transparent 28%),
+ radial-gradient(ellipse at 90% 80%,rgba(121,84,59,.08),transparent 30%),var(--paper);
+ line-height:1.9}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;z-index:-1;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.22'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+.shell{max-width:1120px;margin:auto;padding:0 22px}
+header{padding:18px 0;border-bottom:1px solid rgba(121,84,59,.22);background:rgba(251,245,233,.72);backdrop-filter:blur(10px);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:1.1rem}
+.seal{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--brown);font-family:Amiri,serif;font-size:1.5rem;background:var(--paper2);box-shadow:inset 0 0 0 4px rgba(181,138,77,.12)}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{font-size:.87rem;color:var(--muted);padding:7px 12px;border-radius:20px}
+nav a:hover{background:#eadbc4;color:var(--ink)}
+.hero{padding:68px 0 48px;text-align:center;position:relative}
+.eyebrow{letter-spacing:.08em;color:var(--brown2);font-size:.82rem;font-weight:700}
+.hero h1{font-family:Amiri,serif;font-size:clamp(3rem,8vw,5.3rem);line-height:1.25;margin:8px 0;color:#563c2b;font-weight:700}
+.hero p{max-width:650px;margin:12px auto;color:var(--muted);font-size:1.03rem}
+.ornament{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);margin:18px auto}
+.ornament:before,.ornament:after{content:"";width:68px;height:1px;background:var(--line)}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.btn{border:1px solid var(--brown);padding:10px 20px;border-radius:4px;background:var(--brown);color:#fff8ed;font:inherit;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brown)}
+.section{padding:35px 0 48px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
+.kicker{font-size:.75rem;color:var(--brown2);font-weight:800}
+h2{font-family:Amiri,serif;font-size:2rem;margin:0;color:#563c2b}
+.sub{color:var(--muted);margin:4px 0 0;font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:rgba(251,245,233,.82);border:1px solid var(--line);padding:20px;border-radius:7px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.card:after{content:"";position:absolute;top:0;right:0;width:4px;height:100%;background:linear-gradient(var(--gold),transparent)}
+.card .num{font-family:Amiri,serif;color:var(--gold);font-size:1.7rem}
+.card h3{margin:2px 0 8px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.poem-box{background:linear-gradient(135deg,#efe1ca,#f9f1e4);border:1px solid #d5bd9b;border-radius:8px;padding:24px;text-align:center;box-shadow:var(--shadow)}
+.poem{font-family:Amiri,serif;font-size:1.55rem;line-height:2.1;color:#513b2b}
+.poem small{display:block;font: .8rem 'Vazirmatn';color:var(--muted);margin-top:8px}
+.lesson-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.lesson{background:var(--paper2);border:1px solid var(--line);border-radius:7px;padding:22px}
+.lesson h3{margin:0 0 8px;color:var(--brown)}
+.example{background:#f0e3ce;border-right:3px solid var(--gold);padding:12px 15px;margin:13px 0;border-radius:3px;font-family:Amiri,serif;font-size:1.2rem}
+.tip{font-size:.88rem;color:var(--muted)}
+.more{border-top:1px solid var(--line);margin-top:13px;padding-top:9px}
+.more h4{font-size:.9rem;color:var(--brown);margin:9px 0 3px}
+.more ul{margin:4px 0;padding-right:19px;color:var(--muted);font-size:.87rem}
+.more li{margin:3px 0}
+.more .example{font-size:1.12rem;margin:7px 0;padding:8px 11px}
+.more small{display:block;font: .76rem 'Vazirmatn';color:var(--muted)}
+
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.step{padding:17px;border:1px dashed var(--brown2);border-radius:6px;background:rgba(251,245,233,.6)}
+.step b{display:block;color:var(--brown);margin-bottom:5px}
+.quiz{background:#eadbc4;border:1px solid #c9ad87;padding:24px;border-radius:8px}
+.quiz p{margin-top:0;font-weight:600}
+.options{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.option{border:1px solid #c5aa86;background:#f8f0e3;padding:10px 14px;text-align:right;border-radius:4px;cursor:pointer;font:inherit;color:var(--ink)}
+.option:hover{background:#e8d5b8}
+.option.correct{border-color:#637b50;background:#e4ead9}
+.option.wrong{border-color:#a45b48;background:#f1dfd7}
+#feedback{min-height:30px;margin:12px 0 0;color:var(--brown);font-weight:600}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;text-align:center;color:var(--muted);font-size:.85rem}
+.search{width:100%;padding:12px 14px;border:1px solid var(--line);background:#fff9ef;border-radius:5px;font:inherit;color:var(--ink);margin:8px 0 18px}
+.tag{display:inline-block;background:#eadbc4;color:#755338;border-radius:20px;padding:3px 10px;font-size:.75rem;margin:3px}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr}.lesson-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.section-head{display:block}nav{display:none}.hero{padding-top:48px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.poem{font-size:1.3rem}.shell{padding:0 16px}}
+</style>
+</head>
+<body>
+<header><div class="shell nav">
+ <a class="brand" href="#top"><span class="seal">ن</span><span>نقشِ سخن</span></a>
+ <nav><a href="#path">راهِ مطالعه</a><a href="#devices">آرایه‌ها</a><a href="#poetry">خوانش شعر</a><a href="#quiz">آزمونک</a></nav>
+</div></header>
+<main id="top">
+<section class="hero shell">
+ <div class="eyebrow">دفتر کوچکِ کشف و خواندن</div>
+ <h1>نقشِ سخن</h1>
+ <div class="ornament">✦ ❧ ✦</div>
+ <p>اینجا قرار است شعر را فقط نخوانیم؛ نشانه‌هایش را پیدا کنیم، رابطه‌ی واژه‌ها را ببینیم و از لابه‌لای تصویرها به معنای پنهان بیت برسیم.</p>
+ <div class="hero-actions"><a class="btn" href="#path">ورود به دفتر</a><a class="btn ghost" href="#quiz">رفتن به آزمونک</a></div>
+</section>
+<section class="section shell" id="path">
+ <div class="section-head"><div><div class="kicker">فهرست دفتر</div><h2>از کجا شروع کنیم؟</h2><p class="sub">هر بخش یک مهارت کوچک برای خواندن دقیق‌تر شعر است.</p></div><span class="tag">نسخه‌ی آموزشی</span></div>
+ <div class="grid">
+  <article class="card"><div class="num">۱</div><h3>دیدنِ تصویر</h3><p>بفهمیم شاعر چه چیزی را پیش چشم ما می‌سازد و کدام واژه‌ها تصویر را شکل می‌دهند.</p></article>
+  <article class="card"><div class="num">۲</div><h3>شنیدنِ آهنگ</h3><p>به پایان مصراع‌ها و تکرار صداها توجه کنیم تا قافیه و ردیف را تشخیص دهیم.</p></article>
+  <article class="card"><div class="num">۳</div><h3>گشودنِ معنا</h3><p>معنی ظاهری را بخوانیم و بعد پیام، احساس یا نکته‌ی اصلی بیت را با دلیل توضیح دهیم.</p></article>
+ </div>
+</section>
+<section class="section shell" id="devices">
+ <div class="section-head"><div><div class="kicker">ابزارهای خواندن</div><h2>چند آرایه‌ی پرکاربرد</h2><p class="sub">برای تشخیص آرایه، اول به رابطه‌ی میان واژه‌ها دقت کن؛ نه فقط به ظاهر جمله.</p></div></div>
+ <input class="search" id="search" placeholder="جست‌وجو در نام یا توضیح آرایه‌ها..." aria-label="جست‌وجو در آرایه‌ها">
+ <div class="grid" id="deviceCards">
+  <article class="card" data-key="تشبیه مانند چون شباهت"><span class="tag">تصویرسازی</span><h3>تشبیه</h3><p>وقتی شاعر چیزی را به چیز دیگری شبیه می‌کند تا ویژگی آن روشن‌تر شود.</p><div class="example">چهره‌اش چون ماه می‌درخشید.</div><p class="tip"><b>راه تشخیص:</b> بپرس «چه چیزی به چه چیزی مانند شده؟» و نشانه‌ی شباهت را پیدا کن.</p>
+   <div class="more"><h4>اجزای تشبیه</h4><ul><li><b>مشبّه:</b> چیزی که درباره‌اش سخن می‌گوییم.</li><li><b>مشبّه‌به:</b> چیزی که مشبّه به آن مانند شده است.</li><li><b>ادات:</b> واژه‌هایی مثل چون، مانند، همچون و مثل.</li><li><b>وجه شبه:</b> ویژگی مشترک دو طرف؛ مانند زیبایی یا روشنی.</li></ul><h4>مثال‌های بیشتر</h4><div class="example">دلش مانند آیینه پاک بود.<small>دل به آیینه از نظر پاکی مانند شده است.</small></div><div class="example">دانش چراغی در راه زندگی است.<small>دانش به چراغ از نظر راهنمایی و روشن‌کردن مسیر مانند شده است.</small></div><h4>نکته‌ی مهم</h4><p class="tip">در تشبیه، دو طرف مقایسه را پیدا کن و ویژگی مشترکشان را بنویس. وجود «مثل» به‌تنهایی کافی نیست؛ باید مقایسه‌ای واقعی در جمله شکل گرفته باشد.</p></div></article>
+  <article class="card" data-key="استعاره تشبیه پنهان"><span class="tag">تصویرسازی</span><h3>استعاره</h3><p>یک واژه به جای چیز دیگری می‌آید؛ شباهت وجود دارد، اما مستقیم بیان نمی‌شود.</p><div class="example">بهارِ عمرش از راه رسید.</div><p class="tip"><b>راه تشخیص:</b> ببین آیا واژه در معنی معمول خودش به کار رفته یا به مفهوم دیگری اشاره می‌کند.</p>
+   <div class="more"><h4>مثال‌های بیشتر</h4><div class="example">شیر به میدان آمد.<small>اگر منظور فردی شجاع باشد، «شیر» استعاره از انسان دلیر است.</small></div><div class="example">چراغ دانایی در دلش روشن شد.<small>چراغ به جای آگاهی و دانش آمده است.</small></div><div class="example">بهار عمرش از راه رسید.<small>بهار می‌تواند استعاره از دوران تازگی و شکوفایی زندگی باشد.</small></div><h4>تفاوت با تشبیه</h4><p class="tip">در تشبیه معمولاً هر دو سوی مقایسه دیده می‌شوند؛ در استعاره یکی از آن‌ها حذف می‌شود و واژه‌ی دیگر به جای آن می‌نشیند. برای تشخیص، معنی پنهان واژه را توضیح بده.</p></div></article>
+  <article class="card" data-key="تشخیص جان بخشی انسان"><span class="tag">جان‌بخشی</span><h3>تشخیص</h3><p>رفتار یا ویژگی انسانی به طبیعت، جانور یا چیز بی‌جان نسبت داده می‌شود.</p><div class="example">باد، آرام در گوش درختان راز گفت.</div><p class="tip"><b>راه تشخیص:</b> دنبال کاری بگرد که معمولاً فقط انسان انجام می‌دهد.</p>
+   <div class="more"><h4>مثال‌های بیشتر</h4><div class="example">خورشید از پشت کوه لبخند زد.<small>لبخند زدن رفتار انسانی است که به خورشید نسبت داده شده.</small></div><div class="example">ابر خسته بر دشت گریست.<small>خستگی و گریستن به ابر نسبت داده شده است.</small></div><div class="example">درختان به استقبال بهار رفتند.<small>استقبال کردن کاری انسانی است.</small></div><h4>نمونه از شعر فرستاده‌شده</h4><div class="example">«برق از شوق می‌خندد...»<small>خندیدن به پدیده‌ای طبیعی نسبت داده شده است.</small></div><p class="tip">توصیف طبیعی مثل «کوه بلند است» تشخیص نیست؛ اما «کوه به ما سلام کرد» جان‌بخشی دارد.</p></div></article>
+  <article class="card" data-key="تضاد مخالف شب روز"><span class="tag">رابطه‌ی واژه‌ها</span><h3>تضاد</h3><p>دو واژه با معنی مخالف در یک بافت کنار هم می‌آیند.</p><div class="example">از دلِ شب، روشناییِ صبح پدیدار شد.</div><p class="tip"><b>راه تشخیص:</b> واژه‌های مهم را جدا کن و معنی هرکدام را روبه‌روی دیگری بگذار.</p>
+   <div class="more"><h4>جفت‌های متضاد پرکاربرد</h4><p class="tip">شب / روز، تاریکی / روشنایی، غم / شادی، دانایی / نادانی، دور / نزدیک، آمدن / رفتن.</p><h4>مثال‌های بیشتر</h4><div class="example">از دل شب، روشنایی صبح پدیدار شد.<small>شب و روشنایی در برابر هم قرار گرفته‌اند.</small></div><div class="example">گاهی خنده بر لب داریم و گاهی اشک در چشم.<small>خنده و اشک دو حالت متقابل‌اند.</small></div><div class="example">از دوری تو، نزدیکی خاطره‌ها را حس می‌کنم.<small>دوری و نزدیکی متضادند.</small></div><p class="tip">هر دو واژه‌ی متفاوتی متضاد نیستند؛ باید معنی آن‌ها واقعاً مخالف باشد.</p></div></article>
+  <article class="card" data-key="مراعات نظیر تناسب واژه"><span class="tag">رابطه‌ی واژه‌ها</span><h3>مراعات نظیر</h3><p>چند واژه از یک مجموعه یا فضای معنایی در کنار هم قرار می‌گیرند.</p><div class="example">ابر و باران و رود، همراهِ بهار آمدند.</div><p class="tip"><b>راه تشخیص:</b> ببین واژه‌ها از یک خانواده یا موضوع مشترک‌اند یا نه.</p>
+   <div class="more"><h4>مجموعه‌های معنایی</h4><p class="tip">دریا، موج، ساحل، کشتی؛ باغ، گل، شکوفه، بهار؛ مدرسه، آموزگار، دفتر، دانش‌آموز.</p><h4>مثال‌های بیشتر</h4><div class="example">گل و بلبل و باغ از آمدن بهار گفتند.<small>واژه‌ها فضای مشترک باغ و طبیعت را می‌سازند.</small></div><div class="example">موج و ساحل و کشتی در خیال مسافر بودند.<small>همه به فضای دریا مربوط‌اند.</small></div><div class="example">دفتر و قلم و کاغذ روی میز بود.<small>این واژه‌ها به نوشتن و درس مربوط‌اند.</small></div><h4>تفاوت با تضاد</h4><p class="tip">تضاد یعنی مخالفت معنایی؛ مراعات نظیر یعنی تناسب و ارتباط. «شب و روز» تضاد است، اما «شب و ستاره و ماه» تناسب دارد.</p></div></article>
+  <article class="card" data-key="اغراق بزرگ نمایی"><span class="tag">شیوه‌ی بیان</span><h3>اغراق</h3><p>ویژگی یا اتفاقی بسیار بزرگ‌تر یا شدیدتر از اندازه‌ی واقعی نشان داده می‌شود.</p><div class="example">آن‌قدر گریستم که دریا به راه افتاد.</div><p class="tip"><b>راه تشخیص:</b> از خودت بپرس آیا این اتفاق در دنیای واقعی شدنی و معمول است؟</p>
+   <div class="more"><h4>مثال‌های بیشتر</h4><div class="example">آن‌قدر گریستم که دریا به راه افتاد.<small>مقدار گریه به شکلی غیرواقعی بزرگ نشان داده شده است.</small></div><div class="example">هزار بار نامت را در دل تکرار کردم.<small>هزار برای نشان دادن تکرار بسیار زیاد آمده است.</small></div><div class="example">صد سال گذشت تا دوباره او را دیدم.<small>ممکن است منظور انتظار بسیار طولانی باشد، نه دقیقاً صد سال.</small></div><h4>نکته‌ی مهم</h4><p class="tip">هر عدد بزرگی اغراق نیست. باید در بافت جمله نقش بزرگ‌نمایی داشته باشد؛ مثلاً «صد دانش‌آموز» می‌تواند یک تعداد واقعی باشد.</p></div></article>
+ </div>
+</section>
+<section class="section shell" id="poetry">
+ <div class="section-head"><div><div class="kicker">کارگاه خواندن</div><h2>یک بیت را چندبار بخوان</h2><p class="sub">نمونه‌های کوتاه از شعرهای فرستاده‌شده، برای تمرین نگاه دقیق‌تر.</p></div></div>
+ <div class="poem-box"><div class="poem">«به نام خداوند جان‌آفرین»<br>«خداوند بخشنده...»<small>نمونه‌ای برای توجه به آغاز ستایش‌آمیز شعر</small></div></div>
+ <div class="lesson-grid" style="margin-top:16px">
+  <article class="lesson"><h3>۱. واژه‌ها چه فضایی می‌سازند؟</h3><p>در ترکیب «خانه‌ی خوب خدا»، واژه‌ی «خانه» یک مکان آشنا را به ذهن می‌آورد و صفت «خوب» نگاه مثبت گوینده را نشان می‌دهد.</p><div class="example">«گفت: اینجا خانه‌ی خوب خداست»</div><p class="tip">برای تحلیل، اول معنی واژه‌ها را ساده و روشن بنویس؛ بعد درباره‌ی حس و فضای جمله توضیح بده.</p></article>
+  <article class="lesson"><h3>۲. از عبارت به مفهوم برس</h3><p>در عبارت «دست در دست پدر»، فقط یک حرکت جسمی نمی‌بینیم؛ این تصویر می‌تواند حس همراهی، امنیت و اعتماد را هم منتقل کند.</p><div class="example">«تا که یک شب، دست در دست پدر...»</div><p class="tip">نکته: مفهوم‌های پیشنهادی را با فضای کل شعر بسنج؛ هر برداشتی لزوماً پاسخ قطعی نیست.</p></article>
+  <article class="lesson"><h3>۳. تضاد را با دقت پیدا کن</h3><p>اگر در بیتی دو واژه‌ی مخالف آمده باشد، احتمال وجود تضاد هست؛ اما باید ببینی هر دو واژه در همان معنیِ مخالف به کار رفته‌اند.</p><div class="example">شب / روز — تاریکی / روشنایی</div><p class="tip">این جفت‌ها نمونه‌ی آموزشی‌اند؛ برای پاسخ درباره‌ی شعر، خودِ واژه‌های متن را مشخص کن.</p></article>
+  <article class="lesson"><h3>۴. پیام بیت را حدس نزن</h3><p>برای نوشتن مفهوم، از واژه‌ها و اتفاق‌های همان بیت کمک بگیر. یک جمله‌ی کوتاه بنویس که بگوید شاعر چه اندیشه یا احساسی را منتقل می‌کند.</p><div class="example">«پرس‌وجو از کار او کاری خطاست»</div><p class="tip">می‌توانی بنویسی: گوینده در این بخش، کنجکاوی درباره‌ی کار دیگری را نادرست می‌داند؛ سپس آن را با متن کامل بررسی کن.</p></article>
+ </div>
+</section>
+<section class="section shell" id="method">
+ <div class="section-head"><div><div class="kicker">روش پیشنهادی</div><h2>چهار قدم برای تحلیل یک بیت</h2></div></div>
+ <div class="steps">
+  <div class="step"><b>قدم اول: معنی ساده</b><span class="tip">بیت را به زبان امروز بازنویسی کن؛ فعلاً دنبال آرایه نگرد.</span></div>
+  <div class="step"><b>قدم دوم: نشانه‌ها</b><span class="tip">واژه‌های تکراری، متضاد، هم‌خانواده و عبارت‌های تصویری را علامت بزن.</span></div>
+  <div class="step"><b>قدم سوم: نام‌گذاری</b><span class="tip">برای هر نشانه، آرایه‌ی مناسب را انتخاب کن و دلیلش را بنویس.</span></div>
+ </div>
+</section>
+<section class="section shell" id="quiz">
+ <div class="section-head"><div><div class="kicker">خودآزمایی</div><h2>آزمونکِ کوتاه</h2><p class="sub">یک پاسخ را انتخاب کن و بازخورد را ببین.</p></div></div>
+ <div class="quiz">
+  <p>در عبارت «باد، آرام در گوش درختان راز گفت» کدام آرایه دیده می‌شود؟</p>
+  <div class="options">
+   <button class="option" data-answer="wrong">تضاد</button>
+   <button class="option" data-answer="correct">تشخیص</button>
+   <button class="option" data-answer="wrong">اغراق</button>
+   <button class="option" data-answer="wrong">قافیه</button>
+  </div>
+  <div id="feedback" aria-live="polite"></div>
+  <button class="btn ghost" id="again" style="display:none">دوباره تمرین کن</button>
+ </div>
+</section>
+</main>
+<footer><div class="shell"><div class="ornament">❧</div><b>نقشِ سخن</b><br>خواندن، دیدن، اندیشیدن<br><span>یک دفتر آموزشی مستقل برای تمرین ادبیات فارسی</span></div></footer>
+<script>
+const search=document.getElementById('search');
+search.addEventListener('input',()=>{
+ const q=search.value.trim().toLowerCase();
+ document.querySelectorAll('#deviceCards .card').forEach(card=>{
+  card.style.display=card.innerText.toLowerCase().includes(q)||card.dataset.key.includes(q)?'':'none';
+ });
+});
+const opts=[...document.querySelectorAll('.option')],feedback=document.getElementById('feedback'),again=document.getElementById('again');
+opts.forEach(o=>o.addEventListener('click',()=>{
+ opts.forEach(x=>{x.disabled=true;if(x.dataset.answer==='correct')x.classList.add('correct')});
+ if(o.dataset.answer==='correct'){feedback.textContent='آفرین! نسبت دادن «راز گفتن» به باد، رفتاری انسانی است؛ پس تشخیص داریم.'}
+ else{o.classList.add('wrong');feedback.textContent='این گزینه درست نیست. به فعل «راز گفتن» دقت کن؛ این کار به انسان نسبت داده می‌شود.'}
+ again.style.display='inline-block';
+}));
+again.addEventListener('click',()=>{opts.forEach(x=>{x.disabled=false;x.classList.remove('correct','wrong')});feedback.textContent='';again.style.display='none'});
+</script>
+</body></html>
